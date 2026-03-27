@@ -1,0 +1,1 @@
+Here is the result : some dummy text for first txt file., some dummy text for second txt file.
